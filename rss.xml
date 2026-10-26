@@ -6,27 +6,97 @@
   <description>Calculate your ACA health insurance subsidy, FPL percent, and monthly credits.</description>
   <language>en-us</language>
   <atom:link href="https://us-aca-health-insurance-subsidy.enjoy-onepage.com/rss.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Mon, 19 Oct 2026 02:24:10 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 26 Oct 2026 12:09:45 +0000</lastBuildDate>
+  <item>
+    <title>$25k Income ACA Subsidy Calculator 2026</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-25k-single.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-25k-single.html</guid>
+    <description>Estimate ACA Premium Tax Credits and Silver 87 CSR benefits at $25,000 income.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>$40k Income ACA Subsidy Calculator 2026</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-40k-single.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-40k-single.html</guid>
+    <description>Calculate monthly ACA health insurance tax credits for a single adult at $40k.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>$50k Couple ACA Subsidy Calculator 2026</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-50k-couple.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-50k-couple.html</guid>
+    <description>Calculate 2-person household ACA health insurance subsidies at $50,000 income.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>$60k Family of 3 ACA Subsidy Calculator</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-60k-family3.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-60k-family3.html</guid>
+    <description>Estimate monthly ACA Marketplace tax credits for a family of 3 earning $60,000.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>$75k Family of 4 ACA Subsidy Calculator</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-75k-family4.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-75k-family4.html</guid>
+    <description>Calculate ACA Silver benchmark subsidies and CSR eligibility for a family of 4.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>$100k Family ACA Subsidy Calculator</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-100k-family4.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/income-100k-family4.html</guid>
+    <description>See how the 8.5% income cap lowers ACA health premiums for a $100,000 family.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>Early Retiree ACA Subsidy Calc (Age 60)</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/age-55-early-retiree.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/age-55-early-retiree.html</guid>
+    <description>Calculate pre-Medicare ACA health insurance subsidies for early retirees 55-64.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>ACA Federal Poverty Level (FPL) Chart</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/guide-fpl-chart.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/guide-fpl-chart.html</guid>
+    <description>Compare 100% to 400% Federal Poverty Level income limits for ACA tax credits.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>ACA Silver Plan CSR 94, 87 &amp; 73 Guide</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/guide-silver-csr.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/guide-silver-csr.html</guid>
+    <description>Learn how Silver 94, 87, and 73 Cost-Sharing Reductions lower ACA deductibles.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>ACA 8.5% Income Cap &amp; 400% FPL Rule</title>
+    <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/guide-400-fpl-cliff.html</link>
+    <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/guide-400-fpl-cliff.html</guid>
+    <description>Calculate ACA subsidies above 400% FPL using the 8.5% household income cap.</description>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
+  </item>
   <item>
     <title>Disclaimer | ACA Health Insurance Subsidy Calc</title>
     <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/disclaimer.html</link>
     <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/disclaimer.html</guid>
     <description>Disclaimer for the ACA Health Insurance Subsidy Calc.</description>
-    <pubDate>Mon, 19 Oct 2026 02:24:10 +0000</pubDate>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
   </item>
   <item>
     <title>Privacy Policy | ACA Health Insurance Subsidy Calc</title>
     <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/privacy.html</link>
     <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/privacy.html</guid>
     <description>Privacy Policy for the ACA Health Insurance Subsidy Calc.</description>
-    <pubDate>Mon, 19 Oct 2026 02:24:10 +0000</pubDate>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
   </item>
   <item>
     <title>Terms of Service | ACA Health Insurance Subsidy Calc</title>
     <link>https://us-aca-health-insurance-subsidy.enjoy-onepage.com/terms.html</link>
     <guid isPermaLink="true">https://us-aca-health-insurance-subsidy.enjoy-onepage.com/terms.html</guid>
     <description>Terms of Service for the ACA Health Insurance Subsidy Calc.</description>
-    <pubDate>Mon, 19 Oct 2026 02:24:10 +0000</pubDate>
+    <pubDate>Mon, 26 Oct 2026 12:09:45 +0000</pubDate>
   </item>
 </channel>
 </rss>

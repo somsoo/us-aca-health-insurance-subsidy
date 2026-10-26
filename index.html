@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PAGE:HEAD START -->
 <title>ACA Health Insurance Subsidy Calc</title>
 <meta name="description" content="Calculate your ACA health insurance subsidy, FPL percent, and monthly credits.">
 <meta name="robots" content="index, follow">
@@ -71,6 +72,7 @@
   ]
 }
 </script>
+<!-- PAGE:HEAD END -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2228289204702106" crossorigin="anonymous"></script>
 <style>
   :root {
@@ -303,16 +305,187 @@
     outline: 2px solid #2563eb !important;
     outline-offset: 2px !important;
   }
-</style>
+  /* Remodel Extra & Sublink Styles */
+  .extra-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  }
+  .extra-section h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 6px;
+  }
+  .extra-section p.extra-desc {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+    line-height: 1.45;
+  }
+  .extra-table-wrap {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+  .extra-table {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.72rem;
+  }
+  .extra-table th {
+    background: #f1f5f9;
+    color: #334155;
+    font-weight: 700;
+    padding: 6px 3px;
+    text-align: right;
+    border: 1px solid var(--border);
+  }
+  .extra-table th:first-child, .extra-table td:first-child {
+    text-align: left;
+    padding-left: 6px;
+  }
+  .extra-table td {
+    padding: 6px 3px;
+    border: 1px solid var(--border);
+    text-align: right;
+    color: #1e293b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .extra-table tr.preset-row {
+    background: #ecfeff;
+    font-weight: 700;
+  }
+  .extra-table tr.preset-row td {
+    color: #0e7490;
+  }
+  .checkpoints-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .checkpoints-card h3 {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 8px;
+  }
+  .checkpoints-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .checkpoints-list li {
+    font-size: 0.82rem;
+    color: #475569;
+    line-height: 1.45;
+    margin-bottom: 8px;
+    padding-left: 18px;
+    position: relative;
+  }
+  .checkpoints-list li:last-child {
+    margin-bottom: 0;
+  }
+  .checkpoints-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #0891b2;
+    font-weight: 800;
+  }
+  .sublinks-section {
+    margin-bottom: 24px;
+  }
+  .sublinks-section h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 14px;
+  }
+  .sublinks-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 768px) {
+    .sublinks-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .sublinks-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  }
+  .sublinks-card h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 12px;
+    line-height: 1.4;
+  }
+  .sublinks-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .sublink-item a {
+    display: block;
+    padding: 8px 12px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: #0e7490;
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.35;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .sublink-item a:hover {
+    background: #ecfeff;
+    border-color: #0891b2;
+    color: #155e75;
+  }
+  .sublink-item a.active {
+    background: #0891b2;
+    color: #ffffff;
+    border-color: #0891b2;
+  }
+  @media (max-width: 480px) {
+    .card, .extra-section, .info-section {
+      padding: 16px 12px;
+    }
+    .extra-table {
+      font-size: 0.68rem;
+    }
+    .extra-table th, .extra-table td {
+      padding: 5px 2px;
+    }
+  }</style>
 </head>
 <body>
 <div class="container">
+  <!-- PAGE:HERO START -->
   <header>
     <h1>ACA Health Insurance Subsidy Calc</h1>
     <p>Estimate your Affordable Care Act Premium Tax Credit (PTC) and net monthly payment.</p>
   </header>
 
-  <!-- ADSENSE START: top -->
+  <!-- PAGE:HERO END -->
+<!-- ADSENSE START: top -->
   <div class="manual-ad-box ad-top-banner" style="width: 100%; max-width: 960px; min-height: 100px; margin: 0 auto 16px; text-align: center; background: transparent;">
     <ins class="adsbygoogle"
          style="display:block; min-height: 100px;"
@@ -373,41 +546,72 @@
 
       <div class="summary-banner">
         <div class="summary-title">Estimated Monthly Subsidy (Tax Credit)</div>
-        <div class="summary-value" id="valMonthlySubsidy">$865 / mo</div>
-        <div class="summary-sub" id="valAnnualSavings">Annual Subsidy Savings: $10,380</div>
+        <div class="summary-value" id="valMonthlySubsidy">$963 / mo</div>
+        <div class="summary-sub" id="valAnnualSavings">Annual Subsidy Savings: $11,555</div>
       </div>
 
       <div class="fpl-badge" id="fplBadge">
         <span>Federal Poverty Level (FPL):</span>
-        <span id="valFplPercent">201% FPL</span>
+        <span id="valFplPercent">201% FPL ($25,820 base)</span>
       </div>
 
       <table class="breakdown-table">
         <tbody>
           <tr>
             <td class="k">Benchmark Silver Plan Premium:</td>
-            <td class="v" id="valBenchmark">$1,040 / mo</td>
+            <td class="v" id="valBenchmark">$1,052 / mo</td>
           </tr>
           <tr>
             <td class="k">Your Expected Monthly Contribution:</td>
-            <td class="v" id="valExpectedCont">$175 / mo</td>
+            <td class="v" id="valExpectedCont">$89 / mo</td>
           </tr>
           <tr>
             <td class="k">Net Out-of-Pocket Payment:</td>
-            <td class="v" id="valNetPayment" style="color: #0891b2;">$175 / mo</td>
+            <td class="v" id="valNetPayment" style="color: #0891b2;">$89 / mo</td>
           </tr>
           <tr>
             <td class="k">Required Income Contribution Rate:</td>
-            <td class="v" id="valContRate">4.04% of Income</td>
+            <td class="v" id="valContRate">2.06% of Income</td>
           </tr>
         </tbody>
       </table>
 
       <div class="csr-box" id="csrBox">
-        <strong>Cost-Sharing Reductions (CSR):</strong> Eligible for Silver 73 CSR plan with reduced deductibles and copays.
+        <strong>Cost-Sharing Reductions (CSR):</strong> Eligible for Silver 73 CSR plan with moderate deductible discounts.
       </div>
     </section>
   </div>
+
+  <!-- PAGE:EXTRA START -->
+  <!-- PAGE:EXTRA END -->
+
+  <!-- PAGE:SUBLINKS START -->
+  <section class="sublinks-section">
+    <h2>ACA Subsidy Scenarios &amp; Resource Guides</h2>
+    <div class="sublinks-grid">
+      <div class="sublinks-card">
+        <h3>📊 ACA Subsidy Scenarios by Income &amp; Household Size</h3>
+        <ul class="sublinks-list">
+          <li class="sublink-item"><a href="/income-25k-single.html">$25,000 Income (Single Adult • Silver 87 CSR)</a></li>
+          <li class="sublink-item"><a href="/income-40k-single.html">$40,000 Income (Single Adult • 266% FPL)</a></li>
+          <li class="sublink-item"><a href="/income-50k-couple.html">$50,000 Income (Couple • 245% FPL • CSR 73)</a></li>
+          <li class="sublink-item"><a href="/income-60k-family3.html">$60,000 Income (Family of 3 • 232% FPL)</a></li>
+          <li class="sublink-item"><a href="/income-75k-family4.html">$75,000 Income (Family of 4 • 240% FPL)</a></li>
+          <li class="sublink-item"><a href="/income-100k-family4.html">$100,000 Income (Family of 4 • 321% FPL)</a></li>
+        </ul>
+      </div>
+      <div class="sublinks-card">
+        <h3>📌 Early Retiree, FPL Thresholds &amp; Silver CSR Guides</h3>
+        <ul class="sublinks-list">
+          <li class="sublink-item"><a href="/age-55-early-retiree.html">Early Retiree (Age 55–64) Pre-Medicare Subsidies</a></li>
+          <li class="sublink-item"><a href="/guide-fpl-chart.html">Federal Poverty Level (FPL) 100%–400% Chart</a></li>
+          <li class="sublink-item"><a href="/guide-silver-csr.html">Silver CSR 94 vs 87 vs 73 Deductible Savings</a></li>
+          <li class="sublink-item"><a href="/guide-400-fpl-cliff.html">8.5% Income Cap &amp; Above 400% FPL Subsidies</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- PAGE:SUBLINKS END -->
   <!-- ADSENSE START: mid -->
   <div class="manual-ad-box ad-mid-banner" style="width: 100%; max-width: 960px; min-height: 250px; margin: 20px auto; text-align: center; background: transparent;">
     <ins class="adsbygoogle"
@@ -444,9 +648,11 @@
   <section class="info-section">
     <h2>Frequently Asked Questions</h2>
     <div class="faq-list">
+      <!-- PAGE:FAQ START -->
       <div class="faq-item"><h3>What is the Affordable Care Act (ACA) Premium Tax Credit?</h3><p>The ACA Premium Tax Credit is a federal subsidy that lowers monthly health insurance premiums for eligible individuals and families purchasing coverage through HealthCare.gov or state exchanges.</p></div>
       <div class="faq-item"><h3>What income qualifies for health insurance subsidies under the ACA?</h3><p>Subsidies are available starting at 100% of the Federal Poverty Level. Under enhanced rules, premium contributions are capped at 8.5% of household income even for incomes above 400% FPL.</p></div>
       <div class="faq-item"><h3>What are Cost-Sharing Reductions (CSR) and how do they work?</h3><p>Cost-Sharing Reductions are extra discounts that lower out-of-pocket healthcare costs such as deductibles, copayments, and coinsurance when you enroll in a Silver category plan with income up to 250% FPL.</p></div>
+      <!-- PAGE:FAQ END -->
     </div>
   </section>
 
